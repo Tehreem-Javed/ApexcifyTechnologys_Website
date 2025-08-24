@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apexcify Technologies</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+</head>
+<body>
+    <!-- ===== Header / Navbar ===== -->
+    <header>
+        <nav class="navbar">
+            <div class="brand">Apexcify Technologies</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Apexcify Technologies</h1>
+            <p>Creative digital solutions tailored for your success.</p>
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- ===== Services Section ===== -->
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-cards">
+            <div class="card">
+                <img src="images/web-dev.jpg" alt="Web Development" class="lightbox-trigger">
+                <h3>Web Development</h3>
+                <p>Professional website design & development to grow your business online.</p>
+            </div>
+            <div class="card">
+                <img src="images/app-dev.png" alt="App Development" class="lightbox-trigger">
+                <h3>App Development</h3>
+                <p>Custom mobile applications for Android & iOS platforms.</p>
+            </div>
+            <div class="card">
+                <img src="images/marketing.png" alt="Digital Marketing" class="lightbox-trigger">
+                <h3>Digital Marketing</h3>
+                <p>SEO, social media & digital strategies to boost visibility.</p>
+            </div>
+            <div class="card">
+                <img src="images/graphic-design.png" alt="Graphic Design" class="lightbox-trigger">
+                <h3>Graphic Design</h3>
+                <p>Creative visuals, branding & graphic design services.</p>
+            </div>
+            <div class="card">
+                <img src="images/logo-design.jpg" alt="Logo Design" class="lightbox-trigger">
+                <h3>Logo Design</h3>
+                <p>Unique logo designs that represent your brand identity.</p>
+            </div>
+            <div class="card">
+                <img src="images/maintenance.jpg" alt="Maintenance & Support" class="lightbox-trigger">
+                <h3>Maintenance & Support</h3>
+                <p>Reliable IT support and website/app maintenance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Lightbox (Popup) ===== -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="">
+        <button class="nav-btn prev">&#10094;</button>
+        <button class="nav-btn next">&#10095;</button>
+    </div>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>At Apexcify Technologies, we specialize in delivering digital solutions 
+           that empower businesses to succeed. Our expert team combines creativity, 
+           technology, and strategy to help clients achieve their goals.</p>
+    </section>
+
+    <!-- ===== Testimonials Section ===== -->
+    <section id="testimonials" class="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-cards">
+            <div class="testimonial">
+                <p>"Apexcify transformed our online presence with a stunning website. Highly recommended!"</p>
+                <h4>- Client A</h4>
+            </div>
+            <div class="testimonial">
+                <p>"Their app development team delivered exactly what we needed, on time and with great quality."</p>
+                <h4>- Client B</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2025 Apexcify Technologies. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/navigation.js"></script>
+    <script src="js/lightbox.js"></script>
+    <script src="js/filters.js"></script>
+</body>
+</html>
